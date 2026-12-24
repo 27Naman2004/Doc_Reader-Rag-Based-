@@ -200,10 +200,3 @@ curl -X POST http://localhost:8080/api/chat ^
 **Future Enhancements:** Add user authentication, per-document filtering/deletion, streaming responses (SSE), and OCR support for scanned PDFs.
 
 ---
-
-## Screenshots
-
-*(Add screenshots of your running app here before final submission:)*
-- `docs/upload-ui.png` — PDF upload & indexing
-- `docs/chat-answer.png` — Question answering with retrieved context chunks
-- `docs/mongodb-atlas.png` — Stored 768-dim vectors in MongoDB Atlas
